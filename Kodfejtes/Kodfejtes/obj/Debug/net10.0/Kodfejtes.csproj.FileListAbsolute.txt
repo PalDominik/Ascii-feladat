@@ -1,0 +1,14 @@
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\bin\Debug\net10.0\Kodfejtes.exe
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\bin\Debug\net10.0\Kodfejtes.deps.json
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\bin\Debug\net10.0\Kodfejtes.runtimeconfig.json
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\bin\Debug\net10.0\Kodfejtes.dll
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\bin\Debug\net10.0\Kodfejtes.pdb
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\obj\Debug\net10.0\Kodfejtes.GeneratedMSBuildEditorConfig.editorconfig
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\obj\Debug\net10.0\Kodfejtes.AssemblyInfoInputs.cache
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\obj\Debug\net10.0\Kodfejtes.AssemblyInfo.cs
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\obj\Debug\net10.0\Kodfejtes.csproj.CoreCompileInputs.cache
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\obj\Debug\net10.0\Kodfejtes.dll
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\obj\Debug\net10.0\refint\Kodfejtes.dll
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\obj\Debug\net10.0\Kodfejtes.pdb
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\obj\Debug\net10.0\Kodfejtes.genruntimeconfig.cache
+D:\2025-2027(remélem)\Csharp\console\02.09\ASCII Feladat\Kodfejtes\Kodfejtes\obj\Debug\net10.0\ref\Kodfejtes.dll
